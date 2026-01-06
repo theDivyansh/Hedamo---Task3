@@ -1,0 +1,75 @@
+@keyframes skeleton-loading {
+  0% {
+    background-position: -1000px 0;
+  }
+  100% {
+    background-position: 1000px 0;
+  }
+}
+
+.skeleton {
+  background: linear-gradient(
+    90deg,
+    var(--color-neutral-200),
+    var(--color-neutral-100),
+    var(--color-neutral-200)
+  );
+  background-size: 1000px 100%;
+  border-radius: var(--radius-md);
+  animation: skeleton-loading 2s infinite;
+}
+
+.product-card-skeleton {
+  padding: var(--spacing-6);
+  border: 1px solid var(--color-neutral-200);
+  border-radius: var(--radius-lg);
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-4);
+}
+
+.skeleton-line {
+  height: 16px;
+  background: linear-gradient(
+    90deg,
+    var(--color-neutral-200),
+    var(--color-neutral-100),
+    var(--color-neutral-200)
+  );
+  background-size: 1000px 100%;
+  border-radius: var(--radius-md);
+  animation: skeleton-loading 2s infinite;
+}
+
+.skeleton-line--title {
+  height: 20px;
+  width: 60%;
+}
+
+.skeleton-line--text {
+  height: 14px;
+  width: 80%;
+}
+
+.skeleton-line--badge {
+  height: 24px;
+  width: 80px;
+}
+
+.skeleton-line--timestamp {
+  height: 14px;
+  width: 100px;
+}
+
+.skeleton-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: var(--spacing-2);
+}
+
+@media (max-width: 768px) {
+  .product-card-skeleton {
+    padding: var(--spacing-4);
+  }
+}

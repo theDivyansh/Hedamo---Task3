@@ -1,0 +1,210 @@
+export const mockProducts = [
+  {
+    id: '1',
+    name: 'Khadi Cotton Saree',
+    category: 'Textiles',
+    producer: 'Khadi Village Industries',
+    status: 'published',
+    lastUpdated: '2024-01-04',
+    declaredBy: 'Priya Sharma, Production Director',
+    declaredDate: '2024-01-04',
+    evidence: true,
+    evidenceCount: 3,
+    versions: [
+      {
+        version: 2,
+        date: '2024-01-04',
+        status: 'published',
+        changes:
+          'Producer states updated material sourcing information and production methodology',
+      },
+      {
+        version: 1,
+        date: '2024-01-01',
+        status: 'submitted',
+        changes: 'Initial product disclosure submitted by producer',
+      },
+    ],
+  },
+  {
+    id: '2',
+    name: 'Jute Bags',
+    category: 'Packaging',
+    producer: 'Bengal Jute Works',
+    status: 'submitted',
+    lastUpdated: '2024-01-03',
+    declaredBy: 'Rajesh Kumar, Supply Chain Officer',
+    declaredDate: '2024-01-03',
+    evidence: true,
+    evidenceCount: 2,
+    versions: [
+      {
+        version: 1,
+        date: '2024-01-03',
+        status: 'submitted',
+        changes: 'Producer-declared information about biodegradable packaging',
+      },
+    ],
+  },
+  {
+    id: '3',
+    name: 'Chappals - Traditional Leather Footwear',
+    category: 'Apparel',
+    producer: 'Agra Leather Artisans',
+    status: 'published',
+    lastUpdated: '2024-01-02',
+    declaredBy: 'Amrita Desai, Quality Inspector',
+    declaredDate: '2024-01-02',
+    evidence: false,
+    evidenceCount: 0,
+    versions: [
+      {
+        version: 3,
+        date: '2024-01-02',
+        status: 'published',
+        changes:
+          'Producer states updated tanning methods and material sourcing',
+      },
+      {
+        version: 2,
+        date: '2023-12-28',
+        status: 'published',
+        changes:
+          'Information provided by producer regarding craftsmanship details',
+      },
+      {
+        version: 1,
+        date: '2023-12-15',
+        status: 'submitted',
+        changes: 'Initial product information disclosure',
+      },
+    ],
+  },
+  {
+    id: '4',
+    name: 'Brass Utensils Collection',
+    category: 'Household',
+    producer: 'Moradabad Metal Works',
+    status: 'draft',
+    lastUpdated: '2024-01-05',
+    declaredBy: 'Vikram Singh, Manufacturing Head',
+    declaredDate: '2024-01-05',
+    evidence: true,
+    evidenceCount: 4,
+    versions: [
+      {
+        version: 1,
+        date: '2024-01-05',
+        status: 'draft',
+        changes: 'Producer declaration in preparation',
+      },
+    ],
+  },
+  {
+    id: '5',
+    name: 'Assam Tea Blend',
+    category: 'Food & Beverage',
+    producer: 'Assam Tea Gardens Cooperative',
+    status: 'published',
+    lastUpdated: '2024-01-01',
+    declaredBy: 'Deepak Nath, Trading Officer',
+    declaredDate: '2024-01-01',
+    evidence: true,
+    evidenceCount: 5,
+    versions: [
+      {
+        version: 2,
+        date: '2024-01-01',
+        status: 'published',
+        changes: 'Producer reports updated information about tea processing',
+      },
+      {
+        version: 1,
+        date: '2023-12-20',
+        status: 'submitted',
+        changes:
+          'Initial disclosure with estate sourcing data provided by producer',
+      },
+    ],
+  },
+  {
+    id: '6',
+    name: 'Terracotta Water Coolers',
+    category: 'Environmental',
+    producer: 'Tamil Nadu Pottery Collective',
+    status: 'published',
+    lastUpdated: '2023-12-30',
+    declaredBy: 'Anita Govind, Product Manager',
+    declaredDate: '2023-12-30',
+    evidence: true,
+    evidenceCount: 6,
+    versions: [
+      {
+        version: 2,
+        date: '2023-12-30',
+        status: 'published',
+        changes: 'Producer-reported testing results for water purity standards',
+      },
+      {
+        version: 1,
+        date: '2023-12-10',
+        status: 'submitted',
+        changes: 'Initial product specifications as declared by producer',
+      },
+    ],
+  },
+  {
+    id: '7',
+    name: 'Kundan Jewelry',
+    category: 'Jewelry',
+    producer: 'Jaipur Kundan Studios',
+    status: 'submitted',
+    lastUpdated: '2024-01-04',
+    declaredBy: 'Meera Tanwar, Artisan Director',
+    declaredDate: '2024-01-04',
+    evidence: true,
+    evidenceCount: 8,
+    versions: [
+      {
+        version: 1,
+        date: '2024-01-04',
+        status: 'submitted',
+        changes:
+          'Complete disclosure of traditional craftsmanship methods as stated by producer',
+      },
+    ],
+  },
+  {
+    id: '8',
+    name: 'Natural Henna Powder',
+    category: 'Beauty & Personal Care',
+    producer: 'Indore Henna Processors',
+    status: 'draft',
+    lastUpdated: '2024-01-05',
+    declaredBy: 'Neha Patel, Compliance Manager',
+    declaredDate: '2024-01-05',
+    evidence: false,
+    evidenceCount: 0,
+    versions: [
+      {
+        version: 1,
+        date: '2024-01-05',
+        status: 'draft',
+        changes: 'Producer-declared information about natural henna sourcing',
+      },
+    ],
+  },
+]
+
+export const categories = [
+  'Textiles',
+  'Packaging',
+  'Apparel',
+  'Household',
+  'Food & Beverage',
+  'Environmental',
+  'Jewelry',
+  'Beauty & Personal Care',
+]
+
+export const statuses = ['draft', 'submitted', 'published']

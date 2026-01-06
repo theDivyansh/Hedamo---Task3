@@ -1,0 +1,28 @@
+.card {
+  background-color: var(--color-neutral-0);
+  border: 1px solid var(--color-neutral-200);
+  border-radius: var(--radius-lg);
+  padding: var(--spacing-6);
+  transition: all var(--transition-normal);
+}
+
+.card--interactive {
+  cursor: pointer;
+}
+
+.card--interactive:hover {
+  border-color: var(--color-accent-200);
+  box-shadow: var(--shadow-md);
+  background-color: var(--color-neutral-50);
+}
+
+.card--interactive:focus-visible {
+  outline: 2px solid var(--color-accent-600);
+  outline-offset: 2px;
+}
+
+@media (max-width: 768px) {
+  .card {
+    padding: var(--spacing-4);
+  }
+}
